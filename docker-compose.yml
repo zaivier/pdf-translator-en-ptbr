@@ -1,0 +1,12 @@
+services:
+  translator:
+    build: .
+    env_file: .env
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
+      - docling-models:/root/.cache/docling   # cache dos modelos ML
+    restart: "no"
+
+volumes:
+  docling-models:

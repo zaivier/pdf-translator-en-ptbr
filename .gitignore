@@ -1,0 +1,29 @@
+# Environment
+.env
+.venv/
+
+# Input/Output
+input/
+output/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ML model cache
+.cache/
+.claude/commands/opsx/apply.md
+.claude/commands/opsx/archive.md
+.claude/commands/opsx/explore.md
+.claude/commands/opsx/propose.md
+.claude/skills/openspec-apply-change/SKILL.md
+.claude/skills/openspec-archive-change/SKILL.md
+.claude/skills/openspec-explore/SKILL.md
+.claude/skills/openspec-propose/SKILL.md

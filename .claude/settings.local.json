@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /c/Users/athus/Documents/repo/pdf-translator-en-ptbr/openspec/changes/project-foundation && mkdir -p /c/Users/athus/Documents/repo/pdf-translator-en-ptbr/openspec/changes/pdf-extractor && mkdir -p /c/Users/athus/Documents/repo/pdf-translator-en-ptbr/openspec/changes/llm-factory && mkdir -p /c/Users/athus/Documents/repo/pdf-translator-en-ptbr/openspec/changes/content-analyzer && mkdir -p /c/Users/athus/Documents/repo/pdf-translator-en-ptbr/openspec/changes/translation-pipeline && mkdir -p /c/Users/athus/Documents/repo/pdf-translator-en-ptbr/openspec/changes/documentation)",
+      "Bash(openspec list:*)",
+      "Bash(openspec status:*)",
+      "Bash(openspec instructions:*)",
+      "Bash(mkdir -p src/shared src/entities src/features/extractor src/features/translator src/app input output && touch src/__init__.py src/shared/__init__.py src/entities/__init__.py src/features/__init__.py src/features/extractor/__init__.py src/features/translator/__init__.py src/app/__init__.py)",
+      "Bash(.venv/Scripts/python -c \"import pymupdf4llm; print\\(''ok''\\)\")",
+      "Bash(python -c \":*)",
+      "Bash(.venv/Scripts/python -c \":*)",
+      "Bash(mkdir -p \"c:/Users/athus/Documents/repo/pdf-translator-en-ptbr/openspec/changes/archive\")",
+      "Bash(mv pdf-extractor:*)",
+      "Bash(mv llm-factory:*)",
+      "Bash(mv content-analyzer:*)",
+      "Bash(mv translation-pipeline:*)",
+      "Bash(mv documentation:*)",
+      "Bash(openspec new:*)",
+      "Bash(openspec archive:*)"
+    ]
+  }
+}
